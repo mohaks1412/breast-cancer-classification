@@ -66,7 +66,7 @@ The project also compares individual modalities against the combined multimodal 
 
 ### Model Comparison
 
-![Model Comparison](results/model_comparison.png)
+![Model Comparison](results/model_comparision.png)
 
 ### Confusion Matrix
 
